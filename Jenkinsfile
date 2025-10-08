@@ -41,7 +41,7 @@ pipeline{
                 {
                sh 'docker login -u sridhar76 -p ${DOCKER_HUB_PASWD} '
                }
-                sh 'docker tag myproject1:$BUILD_NUMBER sridhar76/myproject2:$BUILD_NUMBER '
+                sh 'docker tag myproject2:$BUILD_NUMBER sridhar76/myproject2:$BUILD_NUMBER '
                 sh 'docker push sridhar76/myproject2:$BUILD_NUMBER'
             }
         }

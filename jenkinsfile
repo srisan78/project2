@@ -1,0 +1,31 @@
+pipeline{
+    
+    agent any
+    
+    tools{
+        maven 'mymaven'
+    }
+    
+    stages{
+        stage('Clone Repo')
+        {
+            steps{
+                git 'https://github.com/srisan78/project2.git'
+            }
+        }
+        stage('Test Code')
+        {
+            steps{
+                sh 'mvn test'
+            }
+        }
+        
+        stage('Build Code')
+        {
+            steps{
+                sh 'mvn package'
+            }
+        }
+        
+    }
+}

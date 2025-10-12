@@ -33,7 +33,7 @@ pipeline{
             }
         }
         
-        stage('Push the Image to dockerhub')
+        stage('Push the Image to the dockerhub')
         {
             steps{
                 

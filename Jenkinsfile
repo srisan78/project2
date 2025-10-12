@@ -13,7 +13,7 @@ pipeline{
                 git 'https://github.com/srisan78/project2.git'
             }
         }
-        stage('Test Code')
+        stage('Test the  Code')
         {
             steps{
                 sh 'mvn test'

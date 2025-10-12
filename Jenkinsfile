@@ -7,7 +7,7 @@ pipeline{
     }
     
     stages{
-        stage('Clone Repo')
+        stage('Clone Repositories')
         {
             steps{
                 git 'https://github.com/srisan78/project2.git'
